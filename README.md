@@ -1,6 +1,6 @@
 # Sentinel — Defensive Multi-Agent SOC Analyst (MVP)
 
-🚀 **[Launch Live Demo]([https://your-app.streamlit.app/](https://areeb-teslanova-sentinel-soc-analyst-sentinelapp-abstzi.streamlit.app/))**
+🚀 **[Launch Live Demo](https://areeb-teslanova-sentinel-soc-analyst-sentinelapp-abstzi.streamlit.app/)**
 
 A **local-only, free** MVP that investigates security alerts with a team of LLM
 agents, **re-plans when evidence is missing**, and **acts only after human
