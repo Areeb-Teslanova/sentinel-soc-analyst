@@ -1,0 +1,15 @@
+# Core (Step 1)
+python-dotenv
+
+# Backend / orchestration (later steps)
+fastapi
+uvicorn
+langgraph
+langchain-core
+google-generativeai
+
+# UI (later step)
+streamlit
+
+# Misc
+httpx

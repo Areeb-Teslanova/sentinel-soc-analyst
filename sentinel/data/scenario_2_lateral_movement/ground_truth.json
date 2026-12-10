@@ -1,0 +1,11 @@
+{
+  "scenario": "lateral_movement",
+  "expected_verdict": "malicious",
+  "expected_severity": "High",
+  "expected_confidence": 0.9,
+  "expected_escalate": true,
+  "expected_replans": 1,
+  "expected_action": ["propose_account_disable", "propose_isolation"],
+  "expected_approved": true,
+  "notes": "External malicious IP login + psexec lateral movement across servers + DC-sync attempt. The first plan (logins only) misses the endpoint pivot; the RE-PLAN finds it, confidence reaches ~0.9; disable account + isolate host."
+}

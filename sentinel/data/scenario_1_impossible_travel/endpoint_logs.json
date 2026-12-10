@@ -1,0 +1,37 @@
+{
+  "records": [
+    {
+      "ts": "2026-12-10T10:20:30+05:30",
+      "host": "WS-RSHARMA-01",
+      "user": "r.sharma",
+      "action": "session_start",
+      "detail": "interactive logon"
+    },
+    {
+      "ts": "2026-12-10T10:21:05+05:30",
+      "host": "WS-RSHARMA-01",
+      "user": "r.sharma",
+      "action": "file_access",
+      "file_count": 120,
+      "detail": "scattered reads from finance_share"
+    },
+    {
+      "ts": "2026-12-10T10:22:40+05:30",
+      "host": "WS-RSHARMA-01",
+      "user": "r.sharma",
+      "action": "bulk_download",
+      "file_count": 5000,
+      "volume_mb": 2100,
+      "destination": "external_usb",
+      "detail": "mass copy to unmanaged removable media"
+    },
+    {
+      "ts": "2026-12-10T10:24:10+05:30",
+      "host": "WS-RSHARMA-01",
+      "user": "r.sharma",
+      "action": "process_spawn",
+      "process": "rclone.exe",
+      "detail": "unsanctioned sync tool launched"
+    }
+  ]
+}

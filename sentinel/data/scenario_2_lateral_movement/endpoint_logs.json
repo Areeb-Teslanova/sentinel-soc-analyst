@@ -1,0 +1,9 @@
+{
+  "records": [
+    {"ts": "2026-12-10T14:22:30+05:30", "host": "WS-IYER-01", "user": "s.iyer", "action": "session_start", "detail": "interactive logon"},
+    {"ts": "2026-12-10T14:25:10+05:30", "host": "WS-IYER-01", "user": "s.iyer", "action": "smb_access", "detail": "accessed SRV-FINANCE via SMB"},
+    {"ts": "2026-12-10T14:27:40+05:30", "host": "WS-IYER-01", "user": "s.iyer", "action": "psexec", "detail": "psexec.exe launched to SRV-HR"},
+    {"ts": "2026-12-10T14:30:05+05:30", "host": "SRV-HR", "user": "s.iyer", "action": "ntdsutil", "detail": "attempted DC sync on DC-CORE"},
+    {"ts": "2026-12-10T14:31:50+05:30", "host": "WS-IYER-01", "user": "s.iyer", "action": "outbound_c2", "ip": "188.215.18.99", "detail": "beacon to external host"}
+  ]
+}

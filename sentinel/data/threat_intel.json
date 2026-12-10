@@ -1,0 +1,25 @@
+{
+  "feeds": [
+    {
+      "ip": "188.215.18.99",
+      "reputation": "malicious",
+      "labels": ["tor_exit", "credential_stuffing", "anonymizer"],
+      "first_seen": "2026-11-02",
+      "source": "synthetic_ti"
+    },
+    {
+      "ip": "203.0.113.66",
+      "reputation": "suspicious",
+      "labels": ["scanner"],
+      "first_seen": "2026-09-15",
+      "source": "synthetic_ti"
+    },
+    {
+      "ip": "198.51.100.23",
+      "reputation": "benign",
+      "labels": [],
+      "first_seen": "2025-01-01",
+      "source": "synthetic_ti"
+    }
+  ]
+}

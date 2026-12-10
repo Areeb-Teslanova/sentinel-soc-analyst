@@ -1,0 +1,11 @@
+{
+  "scenario": "impossible_travel",
+  "expected_verdict": "malicious",
+  "expected_severity": "High",
+  "expected_confidence": 0.9,
+  "expected_escalate": true,
+  "expected_replans": 1,
+  "expected_action": ["propose_account_disable", "propose_isolation"],
+  "expected_approved": true,
+  "notes": "Impossible travel + 14 failed logins then success + new/unmanaged device + no MFA + IP on threat-intel bad list + post-login bulk exfiltration of 5000 files. Orchestrator should re-plan once to find post-login activity before confidence reaches ~0.9."
+}

@@ -1,0 +1,22 @@
+{
+  "alert_id": "ALT-2026-001",
+  "scenario": "impossible_travel",
+  "detected_at": "2026-12-10T10:25:00+05:30",
+  "user": "r.sharma",
+  "title": "Possible impossible travel: Jaipur -> Romania",
+  "description": "User r.sharma authenticated from Jaipur at 10:02 and again from Romania at 10:20 (18 minutes apart), which is physically impossible.",
+  "events": [
+    {
+      "time": "2026-12-10T10:02:00+05:30",
+      "location": "Jaipur, IN",
+      "ip": "49.207.10.4",
+      "event": "login success"
+    },
+    {
+      "time": "2026-12-10T10:20:00+05:30",
+      "location": "Bucharest, RO",
+      "ip": "188.215.18.99",
+      "event": "login success"
+    }
+  ]
+}

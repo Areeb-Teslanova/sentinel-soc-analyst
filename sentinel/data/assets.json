@@ -1,0 +1,31 @@
+{
+  "users": {
+    "r.sharma": {
+      "role": "finance_analyst",
+      "department": "Finance",
+      "baseline_city": "Jaipur",
+      "mfa_enforced": true,
+      "trust_level": "standard"
+    },
+    "s.iyer": {
+      "role": "db_administrator",
+      "department": "IT",
+      "baseline_city": "Mumbai",
+      "mfa_enforced": true,
+      "trust_level": "privileged"
+    }
+  },
+  "devices": {
+    "DEV-JP-2231": {"owner": "r.sharma", "type": "laptop", "managed": true, "status": "known"},
+    "DEV-UNK-7741": {"owner": "unknown", "type": "unknown", "managed": false, "status": "unknown"},
+    "DEV-IYER-01": {"owner": "s.iyer", "type": "laptop", "managed": true, "status": "known"},
+    "DEV-UNK-9921": {"owner": "unknown", "type": "unknown", "managed": false, "status": "unknown"}
+  },
+  "hosts": {
+    "WS-RSHARMA-01": {"owner": "r.sharma", "os": "Windows 11", "segment": "corp_finance"},
+    "WS-IYER-01": {"owner": "s.iyer", "os": "Windows 11", "segment": "corp_it"},
+    "SRV-FINANCE": {"owner": "finance_app", "os": "Windows Server 2019", "segment": "server"},
+    "SRV-HR": {"owner": "hr_app", "os": "Windows Server 2019", "segment": "server"},
+    "DC-CORE": {"owner": "domain", "os": "Windows Server 2022", "segment": "domain_controllers"}
+  }
+}

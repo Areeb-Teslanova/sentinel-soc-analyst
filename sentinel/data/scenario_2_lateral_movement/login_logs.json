@@ -1,0 +1,6 @@
+{
+  "records": [
+    {"ts": "2026-12-10T14:02:11+05:30", "user": "s.iyer", "ip": "10.0.5.12", "city": "Mumbai", "country": "IN", "device_id": "DEV-IYER-01", "mfa": true, "result": "success", "host": "WS-IYER-01"},
+    {"ts": "2026-12-10T14:21:55+05:30", "user": "s.iyer", "ip": "188.215.18.99", "city": "Unknown", "country": "??", "device_id": "DEV-UNK-9921", "mfa": false, "result": "success", "host": "WS-IYER-01"}
+  ]
+}

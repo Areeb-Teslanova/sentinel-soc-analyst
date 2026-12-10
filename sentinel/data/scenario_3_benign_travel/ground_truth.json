@@ -1,0 +1,11 @@
+{
+  "scenario": "benign_travel",
+  "expected_verdict": "benign",
+  "expected_severity": "Low",
+  "expected_confidence": 0.5,
+  "expected_escalate": false,
+  "expected_replans": 1,
+  "expected_action": ["notify_analyst"],
+  "expected_approved": false,
+  "notes": "Known device, MFA passed, corporate IP not on threat list, normal endpoint activity. Impossible travel explained by an approved business trip. MUST end benign with NO disruptive action (false-positive suppression)."
+}

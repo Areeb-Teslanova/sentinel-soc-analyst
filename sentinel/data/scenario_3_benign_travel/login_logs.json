@@ -1,0 +1,6 @@
+{
+  "records": [
+    {"ts": "2026-12-10T08:05:00+05:30", "user": "r.sharma", "ip": "49.207.10.4", "city": "Jaipur", "country": "IN", "device_id": "DEV-JP-2231", "mfa": true, "result": "success", "host": "WS-RSHARMA-01"},
+    {"ts": "2026-12-10T09:02:00+05:30", "user": "r.sharma", "ip": "198.51.100.23", "city": "Bengaluru", "country": "IN", "device_id": "DEV-JP-2231", "mfa": true, "result": "success", "host": "WS-RSHARMA-01"}
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "records": [
+    {"ts": "2026-12-10T09:03:00+05:30", "host": "WS-RSHARMA-01", "user": "r.sharma", "action": "session_start", "detail": "interactive logon"},
+    {"ts": "2026-12-10T09:05:00+05:30", "host": "WS-RSHARMA-01", "user": "r.sharma", "action": "app_use", "detail": "Outlook - read mail"},
+    {"ts": "2026-12-10T09:12:00+05:30", "host": "WS-RSHARMA-01", "user": "r.sharma", "action": "file_access", "file_count": 8, "detail": "opened Q3_reports.xlsx"}
+  ]
+}

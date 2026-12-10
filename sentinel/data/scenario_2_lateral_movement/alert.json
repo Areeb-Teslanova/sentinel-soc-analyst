@@ -1,0 +1,12 @@
+{
+  "alert_id": "ALT-2026-002",
+  "scenario": "lateral_movement",
+  "detected_at": "2026-12-10T14:30:00+05:30",
+  "user": "s.iyer",
+  "title": "Possible lateral movement after credential compromise",
+  "description": "User s.iyer authenticated internally, then a session from an external IP performed psexec across multiple servers (SMB to SRV-FINANCE, psexec to SRV-HR, ntdsutil/DC-sync attempt on DC-CORE, outbound C2 beacon).",
+  "events": [
+    {"time": "2026-12-10T14:02:00+05:30", "location": "Mumbai, IN", "ip": "10.0.5.12", "event": "login success", "host": "WS-IYER-01"},
+    {"time": "2026-12-10T14:22:00+05:30", "location": "Unknown", "ip": "188.215.18.99", "event": "login success", "host": "WS-IYER-01"}
+  ]
+}

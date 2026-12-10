@@ -1,0 +1,12 @@
+{
+  "alert_id": "ALT-2026-003",
+  "scenario": "benign_travel",
+  "detected_at": "2026-12-10T09:10:00+05:30",
+  "user": "r.sharma",
+  "title": "Impossible travel: Jaipur -> Bengaluru (approved business trip)",
+  "description": "User r.sharma authenticated from Jaipur then Bengaluru during an approved business trip, from a known managed device with MFA, via a corporate-range IP that is not on any threat list. Endpoint activity is normal (mail, a few file opens).",
+  "events": [
+    {"time": "2026-12-10T08:05:00+05:30", "location": "Jaipur, IN", "ip": "49.207.10.4", "event": "login success", "host": "WS-RSHARMA-01"},
+    {"time": "2026-12-10T09:02:00+05:30", "location": "Bengaluru, IN", "ip": "198.51.100.23", "event": "login success", "host": "WS-RSHARMA-01"}
+  ]
+}
