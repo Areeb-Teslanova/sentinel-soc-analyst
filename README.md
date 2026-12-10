@@ -1,5 +1,7 @@
 # Sentinel — Defensive Multi-Agent SOC Analyst (MVP)
 
+🚀 **[Launch Live Demo](https://your-app.streamlit.app/)**
+
 A **local-only, free** MVP that investigates security alerts with a team of LLM
 agents, **re-plans when evidence is missing**, and **acts only after human
 approval**. All data is synthetic; no real systems or offensive code are used.
